@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LensCraft - Professional photography for weddings, portraits, and creative projects. Capturing moments, crafting memories.">
+    <title>LensCraft | Professional Photography</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- ========== HEADER / NAVIGATION ========== -->
+    <header class="header" id="header">
+        <div class="container">
+            <nav class="nav">
+                <!-- Logo -->
+                <a href="#home" class="nav__logo">LensCraft</a>
+                
+                <!-- Navigation Menu -->
+                <div class="nav__menu" id="nav-menu">
+                    <ul class="nav__list">
+                        <li class="nav__item">
+                            <a href="#home" class="nav__link active">Home</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#about" class="nav__link">About</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#portfolio" class="nav__link">Portfolio</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#services" class="nav__link">Services</a>
+                        </li>
+                        <li class="nav__item">
+                            <a href="#contact" class="nav__link">Contact</a>
+                        </li>
+                    </ul>
+                    
+                    <!-- Close button for mobile -->
+                    <div class="nav__close" id="nav-close">
+                        <i class="fas fa-times"></i>
+                    </div>
+                </div>
+                
+                <!-- Hamburger toggle for mobile -->
+                <div class="nav__toggle" id="nav-toggle">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- ========== MAIN CONTENT ========== -->
+    <main class="main">
+        
+        <!-- ========== HERO SECTION ========== -->
+        <section class="hero section" id="home">
+            <div class="hero__overlay"></div>
+            <div class="hero__content">
+                <h1 class="hero__title" data-aos="fade-up">Capturing Moments, Crafting Memories</h1>
+                <p class="hero__subtitle" data-aos="fade-up" data-aos-delay="100">Professional photography for weddings, portraits, and creative projects</p>
+                <div class="hero__buttons" data-aos="fade-up" data-aos-delay="200">
+                    <a href="#portfolio" class="btn btn--primary">View Portfolio</a>
+                    <a href="#contact" class="btn btn--secondary">Contact Me</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== ABOUT SECTION ========== -->
+        <section class="about section" id="about">
+            <div class="container">
+                <div class="about__container">
+                    <div class="about__image" data-aos="fade-right">
+                        <img src="https://images.unsplash.com/photo-1554048612-b6a482bc67e5?w=600&h=600&fit=crop" alt="Photographer">
+                    </div>
+                    <div class="about__content" data-aos="fade-left">
+                        <h2 class="section__title">About Me</h2>
+                        <p class="about__text">
+                            Hi, I'm Alex Thompson, a passionate photographer with over 10 years of experience capturing life's most precious moments. My journey into photography began with a simple love for storytelling through images.
+                        </p>
+                        <p class="about__text">
+                            I specialize in wedding photography, portrait sessions, and creative projects that push the boundaries of visual storytelling. My philosophy is simple: every photograph should tell a story, evoke emotion, and preserve memories that last a lifetime.
+                        </p>
+                        <p class="about__text">
+                            When I'm not behind the camera, you'll find me exploring new locations, experimenting with lighting techniques, or mentoring aspiring photographers. Let's create something beautiful together.
+                        </p>
+                        <a href="#contact" class="btn btn--primary">Book a Session</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== PORTFOLIO SECTION (BENTO STYLE) ========== -->
+        <section class="portfolio section" id="portfolio">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Portfolio</h2>
+                <p class="section__subtitle" data-aos="fade-up">A collection of my finest work</p>
+                
+                <div class="portfolio__grid">
+                    <!-- Portfolio Item 1 -->
+                    <div class="portfolio__item portfolio__item--large" data-aos="fade-up" data-category="Wedding">
+                        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&h=600&fit=crop" alt="Wedding Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Romantic Sunset</h3>
+                            <p class="portfolio__category">Wedding</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 2 -->
+                    <div class="portfolio__item portfolio__item--tall" data-aos="fade-up" data-aos-delay="100" data-category="Portrait">
+                        <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=400&h=600&fit=crop" alt="Portrait Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Urban Portrait</h3>
+                            <p class="portfolio__category">Portrait</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 3 -->
+                    <div class="portfolio__item" data-aos="fade-up" data-aos-delay="200" data-category="Landscape">
+                        <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&h=400&fit=crop" alt="Landscape Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Mountain Vista</h3>
+                            <p class="portfolio__category">Landscape</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 4 -->
+                    <div class="portfolio__item portfolio__item--wide" data-aos="fade-up" data-category="Wedding">
+                        <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?w=800&h=400&fit=crop" alt="Wedding Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Golden Hour Couple</h3>
+                            <p class="portfolio__category">Wedding</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 5 -->
+                    <div class="portfolio__item" data-aos="fade-up" data-aos-delay="100" data-category="Portrait">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=400&fit=crop" alt="Portrait Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Natural Light</h3>
+                            <p class="portfolio__category">Portrait</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 6 -->
+                    <div class="portfolio__item portfolio__item--tall" data-aos="fade-up" data-aos-delay="200" data-category="Wedding">
+                        <img src="https://images.unsplash.com/photo-1606800052052-a08af7148866?w=400&h=600&fit=crop" alt="Wedding Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">First Dance</h3>
+                            <p class="portfolio__category">Wedding</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 7 -->
+                    <div class="portfolio__item portfolio__item--large" data-aos="fade-up" data-category="Landscape">
+                        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=800&h=600&fit=crop" alt="Landscape Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Misty Forest</h3>
+                            <p class="portfolio__category">Landscape</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 8 -->
+                    <div class="portfolio__item" data-aos="fade-up" data-aos-delay="100" data-category="Portrait">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=600&h=400&fit=crop" alt="Portrait Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Fashion Portrait</h3>
+                            <p class="portfolio__category">Portrait</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 9 -->
+                    <div class="portfolio__item portfolio__item--wide" data-aos="fade-up" data-aos-delay="200" data-category="Wedding">
+                        <img src="https://images.unsplash.com/photo-1583939003579-730e3918a45a?w=800&h=400&fit=crop" alt="Wedding Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Ceremony Moment</h3>
+                            <p class="portfolio__category">Wedding</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 10 -->
+                    <div class="portfolio__item" data-aos="fade-up" data-category="Landscape">
+                        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=600&h=400&fit=crop" alt="Landscape Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Ocean Waves</h3>
+                            <p class="portfolio__category">Landscape</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 11 -->
+                    <div class="portfolio__item" data-aos="fade-up" data-aos-delay="100" data-category="Portrait">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=600&h=400&fit=crop" alt="Portrait Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Studio Session</h3>
+                            <p class="portfolio__category">Portrait</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Portfolio Item 12 -->
+                    <div class="portfolio__item" data-aos="fade-up" data-aos-delay="200" data-category="Wedding">
+                        <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?w=600&h=400&fit=crop" alt="Wedding Photography">
+                        <div class="portfolio__overlay">
+                            <h3 class="portfolio__title">Ring Detail</h3>
+                            <p class="portfolio__category">Wedding</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== LIGHTBOX MODAL ========== -->
+        <div class="lightbox" id="lightbox">
+            <div class="lightbox__content">
+                <span class="lightbox__close" id="lightbox-close">&times;</span>
+                <button class="lightbox__prev" id="lightbox-prev">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <img src="" alt="" class="lightbox__image" id="lightbox-image">
+                <button class="lightbox__next" id="lightbox-next">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+                <div class="lightbox__caption">
+                    <h3 class="lightbox__title" id="lightbox-title"></h3>
+                    <p class="lightbox__category" id="lightbox-category"></p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- ========== SERVICES SECTION ========== -->
+        <section class="services section" id="services">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Services</h2>
+                <p class="section__subtitle" data-aos="fade-up">What I offer</p>
+                
+                <div class="services__grid">
+                    <!-- Service 1 -->
+                    <div class="service__card" data-aos="fade-up">
+                        <div class="service__icon">
+                            <i class="fas fa-ring"></i>
+                        </div>
+                        <h3 class="service__title">Wedding Photography</h3>
+                        <p class="service__description">
+                            Timeless, romantic images that tell the story of your special day from start to finish.
+                        </p>
+                    </div>
+                    
+                    <!-- Service 2 -->
+                    <div class="service__card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service__icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <h3 class="service__title">Portrait Sessions</h3>
+                        <p class="service__description">
+                            Professional portraits for individuals, families, and professionals that capture your unique personality.
+                        </p>
+                    </div>
+                    
+                    <!-- Service 3 -->
+                    <div class="service__card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service__icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <h3 class="service__title">Commercial Photography</h3>
+                        <p class="service__description">
+                            High-quality imagery for brands, products, and marketing campaigns that drive results.
+                        </p>
+                    </div>
+                    
+                    <!-- Service 4 -->
+                    <div class="service__card" data-aos="fade-up">
+                        <div class="service__icon">
+                            <i class="fas fa-calendar-alt"></i>
+                        </div>
+                        <h3 class="service__title">Event Coverage</h3>
+                        <p class="service__description">
+                            Complete documentation of corporate events, parties, and special occasions.
+                        </p>
+                    </div>
+                    
+                    <!-- Service 5 -->
+                    <div class="service__card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service__icon">
+                            <i class="fas fa-mountain"></i>
+                        </div>
+                        <h3 class="service__title">Landscape Photography</h3>
+                        <p class="service__description">
+                            Stunning fine art prints of nature's beauty for collectors and interior design.
+                        </p>
+                    </div>
+                    
+                    <!-- Service 6 -->
+                    <div class="service__card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service__icon">
+                            <i class="fas fa-edit"></i>
+                        </div>
+                        <h3 class="service__title">Photo Editing</h3>
+                        <p class="service__description">
+                            Professional retouching and color grading services to perfect your images.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== TESTIMONIALS SECTION ========== -->
+        <section class="testimonials section">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Testimonials</h2>
+                <p class="section__subtitle" data-aos="fade-up">What clients say</p>
+                
+                <div class="testimonials__container" data-aos="fade-up">
+                    <div class="testimonial__wrapper">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial active">
+                            <img src="https://i.pravatar.cc/150?img=1" alt="Client" class="testimonial__image">
+                            <p class="testimonial__text">
+                                "Alex captured our wedding day perfectly! The photos are absolutely stunning and bring back all the emotions of that special day. Highly recommend!"
+                            </p>
+                            <h4 class="testimonial__name">Sarah & Michael Johnson</h4>
+                            <p class="testimonial__role">Wedding Clients</p>
+                        </div>
+                        
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial">
+                            <img src="https://i.pravatar.cc/150?img=5" alt="Client" class="testimonial__image">
+                            <p class="testimonial__text">
+                                "Professional, creative, and a pleasure to work with. The portrait session was fun and relaxed, and the final photos exceeded all expectations."
+                            </p>
+                            <h4 class="testimonial__name">Emily Rodriguez</h4>
+                            <p class="testimonial__role">Portrait Client</p>
+                        </div>
+                        
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial">
+                            <img src="https://i.pravatar.cc/150?img=33" alt="Client" class="testimonial__image">
+                            <p class="testimonial__text">
+                                "We hired Alex for our product launch event, and the photos were incredible. Great eye for detail and perfect understanding of our brand vision."
+                            </p>
+                            <h4 class="testimonial__name">David Chen</h4>
+                            <p class="testimonial__role">Corporate Client</p>
+                        </div>
+                        
+                        <!-- Testimonial 4 -->
+                        <div class="testimonial">
+                            <img src="https://i.pravatar.cc/150?img=9" alt="Client" class="testimonial__image">
+                            <p class="testimonial__text">
+                                "As a fellow creative, I'm very picky about photographers. Alex's work is exceptional - artistic, emotive, and technically flawless. Can't wait to work together again!"
+                            </p>
+                            <h4 class="testimonial__name">Jessica Martinez</h4>
+                            <p class="testimonial__role">Creative Director</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Navigation Dots -->
+                    <div class="testimonial__dots">
+                        <span class="testimonial__dot active" data-index="0"></span>
+                        <span class="testimonial__dot" data-index="1"></span>
+                        <span class="testimonial__dot" data-index="2"></span>
+                        <span class="testimonial__dot" data-index="3"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== CALL TO ACTION SECTION ========== -->
+        <section class="cta section">
+            <div class="cta__overlay"></div>
+            <div class="container">
+                <div class="cta__content" data-aos="fade-up">
+                    <h2 class="cta__title">Ready to Create Something Beautiful?</h2>
+                    <p class="cta__text">Let's work together to capture your most precious moments</p>
+                    <a href="#contact" class="btn btn--primary btn--large">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ========== CONTACT SECTION ========== -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section__title" data-aos="fade-up">Contact Me</h2>
+                <p class="section__subtitle" data-aos="fade-up">Let's discuss your project</p>
+                
+                <form class="contact__form" id="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" data-aos="fade-up">
+                    <div class="form__group">
+                        <label for="name" class="form__label">Name *</label>
+                        <input type="text" id="name" name="name" class="form__input" required>
+                        <span class="form__error" id="name-error"></span>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="email" class="form__label">Email *</label>
+                        <input type="email" id="email" name="email" class="form__input" required>
+                        <span class="form__error" id="email-error"></span>
+                    </div>
+                    
+                    <div class="form__group">
+                        <label for="phone" class="form__label">Phone</label>
+                        <input type="tel" id="phone" name="phone" class="form__input">
+                    </div>
+                    
+                    <div class="form__group form__group--full">
+                        <label for="message" class="form__label">Message *</label>
+                        <textarea id="message" name="message" class="form__textarea" rows="6" required></textarea>
+                        <span class="form__error" id="message-error"></span>
+                    </div>
+                    
+                    <button type="submit" class="btn btn--primary btn--large">Send Message</button>
+                    
+                    <div class="form__message" id="form-message"></div>
+                </form>
+            </div>
+        </section>
+        
+    </main>
+    
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__container">
+                <!-- Footer Column 1: Brand -->
+                <div class="footer__column">
+                    <h3 class="footer__logo">LensCraft</h3>
+                    <p class="footer__tagline">Capturing moments, crafting memories</p>
+                </div>
+                
+                <!-- Footer Column 2: Quick Links -->
+                <div class="footer__column">
+                    <h4 class="footer__title">Quick Links</h4>
+                    <ul class="footer__links">
+                        <li><a href="#home" class="footer__link">Home</a></li>
+                        <li><a href="#about" class="footer__link">About</a></li>
+                        <li><a href="#portfolio" class="footer__link">Portfolio</a></li>
+                        <li><a href="#services" class="footer__link">Services</a></li>
+                        <li><a href="#contact" class="footer__link">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Footer Column 3: Social Media -->
+                <div class="footer__column">
+                    <h4 class="footer__title">Follow Me</h4>
+                    <div class="footer__social">
+                        <a href="https://instagram.com" target="_blank" class="footer__social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" class="footer__social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://twitter.com" target="_blank" class="footer__social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="https://pinterest.com" target="_blank" class="footer__social-link">
+                            <i class="fab fa-pinterest-p"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2025 LensCraft Photography. All rights reserved.
+                </p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scroll-top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+    
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+    
+</body>
+</html>
